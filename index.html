@@ -1,29 +1,37 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Калькулятор президентской стипендии — КГ3</title>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Калькуляторы стипендий — КГ3</title>
 <style>
-:root{--bg:#f4f6fa;--ink:#202638;--muted:#697386;--line:#e3e7ef;--accent:#5948bd;--green:#167653}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,Segoe UI,Arial,sans-serif}.wrap{max-width:980px;margin:auto;padding:26px 16px 50px}.hero{background:linear-gradient(130deg,#25243e,#5749ae);color:white;padding:28px;border-radius:20px}.hero h1{font-size:clamp(27px,4vw,38px);margin:8px 0}.hero p{color:#e8e5ff}.chip{display:inline-block;border:1px solid #ffffff50;border-radius:30px;padding:5px 10px;margin:5px 5px 0 0;font-size:12px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:15px;box-shadow:0 6px 22px #2026380b}.panel h2{font-size:18px;margin:0 0 14px}.summary{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}.metric{padding:17px;border-radius:13px;background:#f4f2ff}.metric.total{background:#eaf7f0}.metric span{display:block;color:var(--muted);font-size:12px}.metric strong{display:block;font-size:32px;margin-top:4px}.metric.total strong{color:var(--green)}.entry{display:grid;grid-template-columns:minmax(230px,1fr) 145px 105px 38px;gap:10px;align-items:end;border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}.field label{display:block;color:var(--muted);font-size:12px;font-weight:650;margin-bottom:5px}.field select,.field input{width:100%;padding:10px;border:1px solid #d8deea;border-radius:9px;background:white;color:var(--ink);font:inherit}.score{font-weight:800;color:var(--green);text-align:right;padding-bottom:10px;white-space:nowrap}.remove{height:39px;border:0;border-radius:8px;background:#fff0f1;color:#b33d48;font-size:20px;cursor:pointer}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.btn{border:0;border-radius:9px;padding:10px 15px;font:inherit;font-weight:700;cursor:pointer}.primary{background:var(--accent);color:white}.soft{background:#efedff;color:var(--accent)}.quiet{background:#f0f2f6;color:#4f596b}.hint,.foot{font-size:12px;color:var(--muted)}.empty{padding:18px;text-align:center;border:1px dashed var(--line);border-radius:10px;color:var(--muted)}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:9px 7px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:12px}.formula{white-space:nowrap}.notice{border-left:3px solid #d5a33b;background:#fff9e9;padding:12px;border-radius:0 8px 8px 0;font-size:13px;color:#65552f}li{margin:7px 0}@media(max-width:680px){.summary{grid-template-columns:1fr}.entry{grid-template-columns:1fr 1fr}.entry .type{grid-column:1/-1}.score{text-align:left;padding:5px 0}.remove{justify-self:end;width:40px}}
-</style></head><body><main class="wrap">
-<header class="hero"><div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.8">Приказ Минобрнауки России от 06.05.2025 № 417</div><h1>Калькулятор достижений</h1><p>Предварительный расчёт баллов президентской стипендии для КГ3 — «Здравоохранение и медицинские науки».</p><span class="chip">КГ3</span><span class="chip">Период для назначения в 2027 году: 01.04.2026–31.03.2027</span></header>
-<section class="panel"><h2>Итоговый результат</h2><div class="summary"><div class="metric total"><span>Сумма баллов</span><strong id="total">0</strong></div><div class="metric"><span>Количество достижений</span><strong id="count">0</strong></div></div><p class="hint">Баллы рассчитываются отдельно для каждой записи, затем суммируются.</p></section>
-<section class="panel"><h2>Мои достижения</h2><div id="entries"></div><div class="buttons"><button class="btn primary" id="add">＋ Добавить достижение</button><button class="btn soft" id="example">Загрузить пример</button><button class="btn quiet" id="clear">Очистить всё</button></div><p class="hint">Указывайте фактическое количество авторов в публикации/свидетельстве или членов команды/проекта.</p></section>
-<section class="panel"><h2>Расшифровка расчёта</h2><div id="details"><div class="empty">Добавьте достижение, чтобы увидеть расчёт.</div></div></section>
-<section class="panel"><h2>Числовые значения для КГ3</h2><div class="tablewrap"><table><thead><tr><th>Достижение</th><th>Базовое значение</th><th>Формула</th></tr></thead><tbody>
-<tr><td>Победа в международном конкурсе из установленного перечня</td><td>15</td><td>15 ÷ K</td></tr><tr><td>Победа во всероссийском конкурсе из установленного перечня</td><td>10</td><td>10 ÷ K</td></tr><tr><td>Участие в предусмотренной методикой НИР/ОКР или инновационном проекте</td><td>35</td><td>35 ÷ K</td></tr><tr><td>Публикация в Белом списке</td><td>25</td><td>25 ÷ K</td></tr><tr><td>Публикация в журнале ВАК категории К1</td><td>20</td><td>20 ÷ K</td></tr><tr><td>Публикация в журнале ВАК категории К2</td><td>15</td><td>15 ÷ K</td></tr><tr><td>Результат интеллектуальной деятельности, подтверждённый патентом или свидетельством (в том числе программа для ЭВМ/база данных)</td><td>20</td><td>20 ÷ K</td></tr><tr><td>Договор о целевом обучении при соблюдении условия методики</td><td>15</td><td>15 баллов фиксированно</td></tr></tbody></table></div><p class="hint">K — количество авторов, членов команды или проекта. Для договора о целевом обучении в столбце КГ3 установлено фиксированное значение 15.</p></section>
-<section class="panel"><h2>Важные ограничения</h2><div class="notice">Калькулятор выполняет арифметический подсчёт по значениям КГ3 из приложения к приказу № 417. Он не подтверждает автоматически, что конкретное достижение соответствует юридическим условиям конкурса.</div><ul><li>Для назначения стипендии в 2027 году учитывается период 01.04.2026–31.03.2027.</li><li>Если достижение соответствует нескольким уровням, применяется максимальное значение. Одна публикация не суммируется как Белый список и ВАК К1.</li><li>Одна только индексация в РИНЦ не означает принадлежность к Белому списку или ВАК К1/К2.</li><li>НИР/ОКР засчитывается только при соответствии специальному условию методики о важнейших наукоёмких технологиях.</li><li>Конкурсы должны входить в установленный перечень; обычное участие в конференции не даёт автоматически баллы по этому критерию.</li><li>Для программы ЭВМ или базы данных нужно полученное свидетельство, а не только поданная заявка.</li><li>Достижение должно соответствовать профилю специальности и направлению подготовки.</li></ul></section>
-<p class="foot">Основа: приложение к приказу Минобрнауки России от 06.05.2025 № 417, столбец КГ3. Расчёт округляется до двух знаков после запятой. Окончательное решение о зачёте достижения принимает конкурсная комиссия.</p>
-</main><script>
-const TYPES=[
-{id:'intl',label:'Победа в международном конкурсе (из установленного перечня)',base:15,divide:true,who:'участников'},
-{id:'all',label:'Победа во всероссийском конкурсе (из установленного перечня)',base:10,divide:true,who:'участников'},
-{id:'research',label:'Предусмотренная методикой НИР / ОКР / инновационный проект',base:35,divide:true,who:'членов команды/проекта'},
-{id:'white',label:'Публикация в Белом списке',base:25,divide:true,who:'авторов'},
-{id:'k1',label:'Публикация в журнале ВАК категории К1',base:20,divide:true,who:'авторов'},
-{id:'k2',label:'Публикация в журнале ВАК категории К2',base:15,divide:true,who:'авторов'},
-{id:'ip',label:'Патент / свидетельство о регистрации программы для ЭВМ или базы данных',base:20,divide:true,who:'авторов'},
-{id:'target',label:'Договор о целевом обучении (при соблюдении условия методики)',base:15,divide:false,who:''}
-];let rows=[],id=0;const type=x=>TYPES.find(t=>t.id===x);const fmt=x=>Number(x).toLocaleString('ru-RU',{maximumFractionDigits:2});const points=r=>type(r.type).divide?type(r.type).base/Math.max(1,Number(r.people)||1):type(r.type).base;
-function add(t='white',p=1){rows.push({id:++id,type:t,people:p});draw()}
-function draw(){const root=document.getElementById('entries');root.innerHTML='';if(!rows.length)root.innerHTML='<div class="empty">Пока нет достижений. Нажмите «Добавить достижение».</div>';rows.forEach(r=>{const t=type(r.type),el=document.createElement('div');el.className='entry';el.innerHTML=`<div class="field type"><label>Вид достижения</label><select class="kind">${TYPES.map(x=>`<option value="${x.id}" ${x.id===r.type?'selected':''}>${x.label}</option>`).join('')}</select></div><div class="field"><label>${t.divide?'Количество '+t.who:'Количество людей (не влияет на баллы)'}</label><input class="people" type="number" min="1" step="1" value="${r.people}" ${t.divide?'':'disabled'}></div><div class="score">${fmt(points(r))} балла</div><button class="remove" type="button" title="Удалить">×</button>`;el.querySelector('.kind').onchange=e=>{r.type=e.target.value;draw()};el.querySelector('.people').oninput=e=>{r.people=Math.max(1,parseInt(e.target.value||'1',10));el.querySelector('.score').textContent=fmt(points(r))+' балла';summary()};el.querySelector('.remove').onclick=()=>{rows=rows.filter(x=>x.id!==r.id);draw()};root.appendChild(el)});summary()}
-function summary(){document.getElementById('total').textContent=fmt(rows.reduce((s,r)=>s+points(r),0));document.getElementById('count').textContent=rows.length;const d=document.getElementById('details');if(!rows.length){d.innerHTML='<div class="empty">Добавьте достижение, чтобы увидеть расчёт.</div>';return}d.innerHTML=`<div class="tablewrap"><table><thead><tr><th>Достижение</th><th>Формула</th><th>Баллы</th></tr></thead><tbody>${rows.map(r=>{const t=type(r.type);return `<tr><td>${t.label}</td><td class="formula">${t.divide?t.base+' ÷ '+r.people:t.base+' (фикс.)'}</td><td><b>${fmt(points(r))}</b></td></tr>`}).join('')}</tbody></table></div>`}
-document.getElementById('add').onclick=()=>add();document.getElementById('clear').onclick=()=>{rows=[];draw()};document.getElementById('example').onclick=()=>{rows=[];add('white',2);add('k1',3);add('ip',1);add('k2',2)};add();
-</script></body></html>
+:root{color-scheme:light;--bg:#f4f6fa;--ink:#202638;--muted:#697386;--line:#e2e7ef;--accent:#5746b8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{max-width:1100px;margin:auto;padding:22px 18px 12px}
+h1{font-size:clamp(23px,4vw,32px);margin:0 0 5px}.sub{color:var(--muted);font-size:14px}
+.switch{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.switch button{border:1px solid var(--line);background:white;color:var(--ink);padding:11px 17px;border-radius:11px;font:inherit;font-weight:700;cursor:pointer}
+.switch button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+main{max-width:1100px;margin:0 auto;padding:0 10px 20px}
+iframe{display:block;width:100%;height:calc(100vh - 165px);min-height:680px;border:0;border-radius:14px;background:#f4f6fa}
+footer{max-width:1100px;margin:0 auto;padding:0 18px 18px;color:var(--muted);font-size:12px}
+@media(max-width:600px){header{padding:16px 12px 10px}.switch button{flex:1;padding:10px 8px;font-size:13px}iframe{height:calc(100vh - 190px);min-height:720px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Калькуляторы стипендий</h1>
+<div class="sub">Выберите тип стипендии. Оба калькулятора рассчитаны для конкурсной группы КГ3 — «Здравоохранение и медицинские науки».</div>
+<nav class="switch" aria-label="Выбор калькулятора">
+<button id="pres" type="button" aria-pressed="true">Президентская стипендия</button>
+<button id="gov" type="button" aria-pressed="false">Правительственная стипендия</button>
+</nav>
+</header>
+<main><iframe id="calc" title="Калькулятор президентской стипендии" src="presidential.html"></iframe></main>
+<footer>Расчёты предварительные. Проверяйте соответствие достижений официальным методикам и требованиям конкурсной комиссии.</footer>
+<script>
+const frame=document.getElementById('calc'),pres=document.getElementById('pres'),gov=document.getElementById('gov');
+function show(which){const isPres=which==='pres';frame.src=isPres?'presidential.html':'government.html';frame.title=isPres?'Калькулятор президентской стипендии':'Калькулятор правительственной стипендии';pres.setAttribute('aria-pressed',String(isPres));gov.setAttribute('aria-pressed',String(!isPres));}
+pres.addEventListener('click',()=>show('pres'));gov.addEventListener('click',()=>show('gov'));
+</script>
+</body></html>
